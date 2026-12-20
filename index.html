@@ -4,184 +4,455 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#160f1c">
-  <meta name="description" content="ÉLORÉ — The Future of Fine Jewellery. Discover a new dimension of luxury.">
-
-  <title>ÉLORÉ | The Future of Fine Jewellery</title>
+  <meta name="theme-color" content="#f8f5f2">
+  <meta name="description" content="AURELLE — Discover extraordinary fine jewellery, timeless diamonds and elegant designs crafted to last.">
+  <title>AURELLE — Elegance, Crafted to Last</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
 
-  <div class="intro" id="intro">
-    <div class="intro-content">
-      <span class="intro-star">✧</span>
-      <h1>ÉLORÉ</h1>
-      <div class="intro-line"></div>
-      <p>THE FUTURE OF FINE JEWELLERY</p>
+  <!-- PAGE LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-brand">
+      <span class="loader-symbol">A</span>
+      <span>AURELLE</span>
+      <small>ELEGANCE, CRAFTED TO LAST</small>
     </div>
-    <button id="skipIntro">ENTER EXPERIENCE ↗</button>
+    <div class="loader-line"><span></span></div>
   </div>
 
-  <header class="navbar">
-    <a href="#home" class="logo">ÉLORÉ<span>.</span></a>
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
 
-    <nav>
+  <!-- NAVIGATION -->
+  <header class="header" id="header">
+    <a href="#home" class="logo" aria-label="AURELLE home">
+      <span class="logo-mark">A</span>
+      <span class="logo-text">AURELLE</span>
+    </a>
+
+    <nav class="desktop-nav">
       <a href="#home">Home</a>
       <a href="#collections">Collections</a>
+      <a href="#bestsellers">Jewellery</a>
       <a href="#story">Our Story</a>
+      <a href="#craftsmanship">Craftsmanship</a>
     </nav>
 
-    <a href="#collections" class="nav-cta">Discover ↗</a>
+    <div class="nav-actions">
+      <a href="#bestsellers" aria-label="Search"><i data-lucide="search"></i></a>
+      <a href="#bestsellers" aria-label="Wishlist"><i data-lucide="heart"></i></a>
+      <a href="#bestsellers" aria-label="Shopping bag"><i data-lucide="shopping-bag"></i></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
+  <!-- MOBILE NAVIGATION -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close navigation">
+      <i data-lucide="x"></i>
+    </button>
+    <a href="#home">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#bestsellers">Jewellery</a>
+    <a href="#story">Our Story</a>
+    <a href="#craftsmanship">Craftsmanship</a>
+    <a href="#newsletter">Contact</a>
+    <p>Elegance, Crafted to Last.</p>
+  </div>
 
-      <div class="hero-content reveal">
-        <p class="eyebrow">✧ REDEFINING LUXURY</p>
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow hero-eyebrow">THE ART OF FINE JEWELLERY</span>
 
         <h1>
-          Elegance<br>
-          <em>Beyond</em><br>
-          Time.
+          Where Elegance<br>
+          Becomes <em>Eternal.</em>
         </h1>
 
-        <p class="description">
-          Where timeless craftsmanship meets the future of fine jewellery.
-          Discover pieces that define your individuality.
+        <p>
+          Discover extraordinary pieces designed to celebrate
+          life's most beautiful moments.
         </p>
 
-        <a href="#collections" class="primary-btn">
-          EXPLORE COLLECTION ↗
-        </a>
-
-        <div class="hero-note">
-          <span>01 / 03</span>
-          <span>AN EXPERIENCE OF ELEGANCE</span>
+        <div class="hero-buttons">
+          <a href="#collections" class="button button-gold">
+            Explore Collection <span>↗</span>
+          </a>
+          <a href="#story" class="button button-outline">
+            Discover Our Story
+          </a>
         </div>
       </div>
 
-      <div class="hero-visual reveal">
-        <div class="glow"></div>
+      <div class="hero-side-note">TIMELESS BEAUTY · EST. 2026</div>
 
-        <img
-          src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85"
-          alt="Elegant luxury jewellery"
-        >
-
-        <span class="floating-star">✧</span>
-        <span class="floating-star star-two">✦</span>
-
-        <div class="image-caption">
-          <small>THE SIGNATURE EDIT</small>
-          <p>Beauty in every detail.</p>
-        </div>
+      <div class="hero-bottom">
+        <span>01 — 04</span>
+        <div class="hero-scroll"><span></span></div>
+        <span>SCROLL TO DISCOVER</span>
       </div>
 
+      <div class="hero-index">A / 001</div>
     </section>
 
-    <section class="marquee">
-      <div class="marquee-track">
-        <span>TIMELESS BEAUTY ✧ MODERN LUXURY ✧ ART IN EVERY DETAIL ✧</span>
-        <span>TIMELESS BEAUTY ✧ MODERN LUXURY ✧ ART IN EVERY DETAIL ✧</span>
-      </div>
+    <!-- INTRO STRIP -->
+    <section class="intro-strip">
+      <span>TIMELESS BY NATURE</span>
+      <span class="intro-star">✳</span>
+      <span>EXQUISITE BY DESIGN</span>
+      <span class="intro-star">✳</span>
+      <span>PRECIOUS IN EVERY WAY</span>
     </section>
 
-    <section class="collections section" id="collections">
-
+    <!-- COLLECTIONS -->
+    <section class="section collections-section" id="collections">
       <div class="section-heading reveal">
-        <p class="eyebrow">DISCOVER OUR WORLD</p>
-        <h2>Curated <em>Collections</em></h2>
-        <p>Jewellery that speaks without saying a word.</p>
+        <div>
+          <span class="eyebrow">CURATED WITH LOVE</span>
+          <h2>Discover Our <em>Collections</em></h2>
+        </div>
+        <p>
+          Every creation tells a story.<br>
+          Find the one that speaks to you.
+        </p>
       </div>
 
       <div class="collection-grid">
 
-        <article class="collection-card reveal">
-          <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85"
-              alt="Luxury rings"
-            >
-            <span class="card-number">01</span>
+        <a href="#bestsellers" class="collection-card collection-tall reveal">
+          <img
+            src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=85"
+            alt="Elegant diamond ring"
+            loading="lazy">
+          <div class="collection-number">01</div>
+          <div class="collection-info">
+            <span>REGAL BEAUTY</span>
+            <h3>The Royal Collection</h3>
+            <span class="collection-link">EXPLORE COLLECTION ↗</span>
           </div>
-          <h3>Rings</h3>
-          <p>Timeless brilliance ↗</p>
+        </a>
+
+        <a href="#bestsellers" class="collection-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85"
+            alt="Luxury diamond necklace"
+            loading="lazy">
+          <div class="collection-number">02</div>
+          <div class="collection-info">
+            <span>FOREVER BRILLIANT</span>
+            <h3>Eternal Diamonds</h3>
+            <span class="collection-link">EXPLORE COLLECTION ↗</span>
+          </div>
+        </a>
+
+        <a href="#bestsellers" class="collection-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85"
+            alt="Elegant gold jewellery"
+            loading="lazy">
+          <div class="collection-number">03</div>
+          <div class="collection-info">
+            <span>GOLDEN MOMENTS</span>
+            <h3>Golden Hour</h3>
+            <span class="collection-link">EXPLORE COLLECTION ↗</span>
+          </div>
+        </a>
+
+        <a href="#bestsellers" class="collection-card collection-wide reveal">
+          <img
+            src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85"
+            alt="Pearl inspired jewellery"
+            loading="lazy">
+          <div class="collection-number">04</div>
+          <div class="collection-info">
+            <span>GRACE IN EVERY DETAIL</span>
+            <h3>Pearl Elegance</h3>
+            <span class="collection-link">EXPLORE COLLECTION ↗</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- BESTSELLERS -->
+    <section class="section bestseller-section" id="bestsellers">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">THE AURELLE EDIT</span>
+          <h2>Most <em>Adored</em> Pieces</h2>
+        </div>
+        <a href="#newsletter" class="text-link">DISCOVER ALL PIECES ↗</a>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=850&q=85" alt="Diamond Solitaire Ring" loading="lazy">
+            <span class="product-tag">BESTSELLER</span>
+            <button class="wishlist" aria-label="Add Diamond Solitaire Ring to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="product-info">
+            <div><h3>Diamond Solitaire Ring</h3><p>18K Gold · Brilliant Cut</p></div>
+            <span class="price">₹48,500</span>
+          </div>
         </article>
 
-        <article class="collection-card reveal">
-          <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85"
-              alt="Luxury necklaces"
-            >
-            <span class="card-number">02</span>
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=850&q=85" alt="Royal Pearl Necklace" loading="lazy">
+            <button class="wishlist" aria-label="Add Royal Pearl Necklace to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
           </div>
-          <h3>Necklaces</h3>
-          <p>Grace in every detail ↗</p>
+          <div class="product-info">
+            <div><h3>Royal Pearl Necklace</h3><p>Natural Pearls · 18K Gold</p></div>
+            <span class="price">₹36,800</span>
+          </div>
         </article>
 
-        <article class="collection-card reveal">
-          <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=85"
-              alt="Luxury earrings"
-            >
-            <span class="card-number">03</span>
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=850&q=85" alt="Golden Halo Earrings" loading="lazy">
+            <button class="wishlist" aria-label="Add Golden Halo Earrings to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
           </div>
-          <h3>Earrings</h3>
-          <p>Make your moment ↗</p>
+          <div class="product-info">
+            <div><h3>Golden Halo Earrings</h3><p>Polished Gold · Modern Form</p></div>
+            <span class="price">₹24,900</span>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=850&q=85" alt="Celestial Bracelet" loading="lazy">
+            <button class="wishlist" aria-label="Add Celestial Bracelet to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="product-info">
+            <div><h3>Celestial Bracelet</h3><p>Gold Plated · Fine Detail</p></div>
+            <span class="price">₹19,500</span>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=850&q=85" alt="Emerald Elegance Ring" loading="lazy">
+            <span class="product-tag">LIMITED EDITION</span>
+            <button class="wishlist" aria-label="Add Emerald Elegance Ring to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="product-info">
+            <div><h3>Emerald Elegance Ring</h3><p>Emerald · 18K Gold</p></div>
+            <span class="price">₹42,000</span>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=850&q=85" alt="Aurora Pendant" loading="lazy">
+            <button class="wishlist" aria-label="Add Aurora Pendant to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="product-info">
+            <div><h3>Aurora Pendant</h3><p>18K Gold · Delicate Finish</p></div>
+            <span class="price">₹28,600</span>
+          </div>
         </article>
 
       </div>
     </section>
 
-    <section class="story section" id="story">
-
+    <!-- BRAND STORY -->
+    <section class="story-section" id="story">
       <div class="story-image reveal">
-        <img
-          src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85"
-          alt="Fine jewellery design"
-        >
-        <div class="story-image-label">CRAFTED TO BE REMEMBERED</div>
+        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1200&q=85" alt="Luxury jewellery editorial photography" loading="lazy">
+        <div class="story-image-caption">THE BEAUTY OF FOREVER — AURELLE</div>
       </div>
 
       <div class="story-content reveal">
-        <p class="eyebrow">THE ÉLORÉ PHILOSOPHY</p>
-        <h2>Beyond Jewellery.<br><em>Into Art.</em></h2>
-
+        <span class="eyebrow">A STORY OF ELEGANCE</span>
+        <h2>More Than Jewellery.<br>A <em>Legacy</em> of Elegance.</h2>
+        <div class="gold-line"></div>
         <p>
-          We believe jewellery is more than an accessory.
-          It is a reflection of identity, emotion and timeless beauty.
-          Every detail tells a story. Every creation leaves a legacy.
+          Some things are simply too precious to be ordinary.
+          At AURELLE, we believe jewellery is more than an
+          accessory — it is a reflection of individuality,
+          a celebration of moments and a treasure to be passed on.
         </p>
-
-        <a href="#contact" class="text-link">DISCOVER OUR WORLD ↗</a>
+        <p>
+          Inspired by timeless beauty and shaped by modern artistry,
+          every creation is imagined to become part of your story.
+        </p>
+        <a href="#craftsmanship" class="button button-dark">OUR PHILOSOPHY <span>↗</span></a>
+        <div class="story-signature">AURELLE <span>— MADE TO MEAN MORE.</span></div>
       </div>
-
     </section>
 
-    <section class="final-section">
-      <div class="final-content reveal">
-        <span>✧</span>
-        <p>AN EXPRESSION OF YOU</p>
-        <h2>Wear Your<br><em>Wonder.</em></h2>
-        <a href="#collections" class="primary-btn">EXPLORE ÉLORÉ ↗</a>
+    <!-- CRAFTSMANSHIP -->
+    <section class="section craft-section" id="craftsmanship">
+      <div class="center-heading reveal">
+        <span class="eyebrow">THE AURELLE PROMISE</span>
+        <h2>Beauty in Every <em>Detail.</em></h2>
+        <p>Three principles. One timeless promise.</p>
       </div>
+
+      <div class="craft-grid">
+        <article class="craft-card reveal">
+          <div class="craft-icon"><i data-lucide="gem"></i></div>
+          <span>01 / PRECISION</span>
+          <h3>Exceptional<br>Craftsmanship</h3>
+          <p>Thoughtfully imagined details and beautifully finished designs make every piece special.</p>
+          <div class="craft-decoration">✳</div>
+        </article>
+
+        <article class="craft-card reveal">
+          <div class="craft-icon"><i data-lucide="leaf"></i></div>
+          <span>02 / CONSCIOUSNESS</span>
+          <h3>Ethically Sourced<br>Materials</h3>
+          <p>A commitment to mindful choices and a more considered approach to fine jewellery.</p>
+          <div class="craft-decoration">✳</div>
+        </article>
+
+        <article class="craft-card reveal">
+          <div class="craft-icon"><i data-lucide="infinity"></i></div>
+          <span>03 / TIMELESSNESS</span>
+          <h3>Timeless<br>Design</h3>
+          <p>Beyond seasons and trends, creating elegance that feels beautiful for generations.</p>
+          <div class="craft-decoration">✳</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDITORIAL BANNER -->
+    <section class="editorial-banner">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1800&q=90" alt="Fine jewellery editorial" loading="lazy">
+      <div class="editorial-overlay"></div>
+      <div class="editorial-content reveal">
+        <span class="eyebrow">A MOMENT. A MEMORY. A MASTERPIECE.</span>
+        <h2>Wear Your <em>Wonder.</em></h2>
+        <a href="#bestsellers" class="button button-gold">FIND YOUR SIGNATURE PIECE ↗</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="center-heading reveal">
+        <span class="eyebrow">WORDS THAT SHINE</span>
+        <h2>Stories of <em>Adoration.</em></h2>
+        <p>A little love from our fictional AURELLE community.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The detailing is absolutely beautiful. My necklace feels timeless, delicate and wonderfully special."</p>
+          <div class="reviewer"><span>AM</span><div><h4>Amelia Morgan</h4><small>A MOMENT TO REMEMBER</small></div></div>
+        </article>
+
+        <article class="testimonial-card testimonial-featured reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Every little detail feels thoughtfully designed. It is the kind of jewellery you treasure forever."</p>
+          <div class="reviewer"><span>SC</span><div><h4>Sophia Carter</h4><small>FOREVER AN AURELLE MOMENT</small></div></div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Elegant, understated and incredibly beautiful. A piece that makes even an ordinary day feel special."</p>
+          <div class="reviewer"><span>EC</span><div><h4>Elena Clarke</h4><small>WITH LOVE, AURELLE</small></div></div>
+        </article>
+      </div>
+      <p class="fictional-note">Conceptual brand presentation — fictional testimonials.</p>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-decoration">✳</div>
+      <span class="eyebrow">A NOTE FROM AURELLE</span>
+      <h2>A Little Sparkle<br>in Your <em>Inbox.</em></h2>
+      <p>Discover new collections, thoughtful stories and a little inspiration.</p>
+
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="emailInput" class="sr-only">Your email address</label>
+        <input type="email" id="emailInput" placeholder="Your email address" required>
+        <button type="submit">SUBSCRIBE ↗</button>
+      </form>
+      <small id="newsletterMessage">BY SUBSCRIBING, YOU AGREE TO RECEIVE AURELLE UPDATES.</small>
     </section>
 
   </main>
 
-  <footer id="contact">
-    <a href="#home" class="footer-logo">ÉLORÉ.</a>
-    <p>THE FUTURE OF FINE JEWELLERY</p>
-    <div class="footer-line"></div>
-    <p class="copyright">© 2026 ÉLORÉ. ALL RIGHTS RESERVED.</p>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">AURELLE</span>
+        </a>
+        <p>Elegance, Crafted to Last.</p>
+        <span class="footer-manifesto">BEAUTY THAT BECOMES YOURS.</span>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#story">Our Story</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>COLLECTIONS</h4>
+        <a href="#collections">The Royal Collection</a>
+        <a href="#collections">Eternal Diamonds</a>
+        <a href="#collections">Golden Hour</a>
+        <a href="#collections">Pearl Elegance</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>THE DETAILS</h4>
+        <a href="#craftsmanship">Our Craft</a>
+        <a href="#newsletter">Contact</a>
+        <a href="#newsletter">Customer Care</a>
+        <a href="#newsletter">Privacy</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>FOLLOW OUR WORLD</h4>
+        <div class="social-links">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="https://pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i data-lucide="image"></i></a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 AURELLE. ALL RIGHTS RESERVED.</span>
+      <span>DESIGNED WITH INTENTION. CRAFTED WITH ELEGANCE.</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
