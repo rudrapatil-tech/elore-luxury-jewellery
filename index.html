@@ -1,341 +1,303 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AURELLE — Elegance, Crafted to Last</title>
-  <meta name="description" content="AURELLE is a fictional luxury jewellery house. Elegance, Crafted to Last.">
-  <meta name="theme-color" content="#f7f2ee">
-  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf7f4">
+  <meta name="description" content="ÉLORÉ — Discover timeless luxury jewellery, crafted to make every moment unforgettable.">
+  <title>ÉLORÉ — Jewellery Beyond Ordinary</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
-
-<!-- SVG library: gradients + jewellery illustrations -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f4e3b8"/><stop offset=".45" stop-color="#c9a45c"/>
-      <stop offset=".7" stop-color="#e6cd94"/><stop offset="1" stop-color="#a98239"/>
-    </linearGradient>
-    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#dcd3f2"/><stop offset="1" stop-color="#b9a9e0"/>
-    </linearGradient>
-    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#9fe0c3"/><stop offset=".5" stop-color="#2f9f78"/><stop offset="1" stop-color="#14573f"/>
-    </linearGradient>
-    <radialGradient id="pearl" cx=".35" cy=".3" r=".8">
-      <stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#efe6e6"/><stop offset="1" stop-color="#cfc2c8"/>
-    </radialGradient>
-    <filter id="soft"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#4a1d3d" flood-opacity=".22"/></filter>
-  </defs>
-
-  <symbol id="ring" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <circle cx="100" cy="128" r="46" fill="none" stroke="url(#gold)" stroke-width="8"/>
-      <circle cx="100" cy="128" r="41" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
-      <path d="M86 84 L100 70 L114 84" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
-      <polygon points="100,26 126,48 100,82 74,48" fill="url(#gem)" stroke="#fff" stroke-width="1.2"/>
-      <path d="M74 48H126M100 26L88 48L100 82L112 48Z" fill="none" stroke="#9d8fcf" stroke-opacity=".6" stroke-width="1"/>
-    </g>
-  </symbol>
-
-  <symbol id="emring" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <circle cx="100" cy="130" r="46" fill="none" stroke="url(#gold)" stroke-width="8"/>
-      <polygon points="82,32 118,32 132,50 132,70 118,86 82,86 68,70 68,50" fill="url(#gold)"/>
-      <polygon points="86,40 114,40 124,52 124,68 114,78 86,78 76,68 76,52" fill="url(#emerald)" stroke="#d8f5e8" stroke-width="1"/>
-      <path d="M86 40L100 59L114 40M100 59V78M76 52L100 59L124 52" fill="none" stroke="#fff" stroke-opacity=".4"/>
-    </g>
-  </symbol>
-
-  <symbol id="pearls" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <path d="M22 34 Q100 210 178 34" fill="none" stroke="url(#pearl)" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 13"/>
-      <circle cx="100" cy="150" r="9" fill="url(#gold)"/>
-      <circle cx="100" cy="170" r="12" fill="url(#pearl)"/>
-    </g>
-  </symbol>
-
-  <symbol id="earrings" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <g id="ear-one">
-        <circle cx="62" cy="42" r="6" fill="url(#gold)"/>
-        <circle cx="62" cy="76" r="22" fill="none" stroke="url(#gold)" stroke-width="5"/>
-        <circle cx="62" cy="76" r="8" fill="url(#gem)"/>
-        <path d="M62 98V114" stroke="url(#gold)" stroke-width="3"/>
-        <path d="M62 112 C48 124 50 146 62 156 C74 146 76 124 62 112Z" fill="url(#gem)" stroke="url(#gold)" stroke-width="2.5"/>
-      </g>
-      <use href="#ear-one" x="76"/>
-    </g>
-  </symbol>
-
-  <symbol id="bracelet" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <ellipse cx="100" cy="100" rx="74" ry="52" fill="none" stroke="url(#gold)" stroke-width="5"/>
-      <ellipse cx="100" cy="100" rx="74" ry="52" fill="none" stroke="url(#gem)" stroke-width="9" stroke-dasharray="0 22" stroke-linecap="round"/>
-      <path d="M100 38 l5 9 10 1 -8 7 3 10 -10 -5 -10 5 3 -10 -8 -7 10 -1z" transform="translate(0 52) scale(.9) translate(11 0)" fill="url(#gold)"/>
-    </g>
-  </symbol>
-
-  <symbol id="pendant" viewBox="0 0 200 200">
-    <g filter="url(#soft)">
-      <path d="M40 22 L100 112 L160 22" fill="none" stroke="url(#gold)" stroke-width="3"/>
-      <path d="M100 108 C70 128 72 160 100 182 C128 160 130 128 100 108Z" fill="url(#gem)" stroke="url(#gold)" stroke-width="4"/>
-      <path d="M100 108V182M82 134H118" stroke="#9d8fcf" stroke-opacity=".5"/>
-      <circle cx="100" cy="112" r="5" fill="url(#gold)"/>
-    </g>
-  </symbol>
-
-  <symbol id="logo-mark" viewBox="0 0 48 48">
-    <path class="mark-a" d="M8 41 L24 9 L40 41 M15 30 H33" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M24 3 L28 7 L24 12 L20 7Z" fill="currentColor"/>
-  </symbol>
-</svg>
-
-<!-- Loader -->
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="loader-inner">
-    <svg class="loader-mark" viewBox="0 0 48 48"><use href="#logo-mark"/></svg>
-    <div class="loader-word">AURELLE</div>
-    <div class="loader-line"><span></span></div>
-  </div>
-</div>
-
-<div class="cursor-dot" id="cursorDot"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-<div class="progress" id="progress"></div>
-
-<!-- Navigation -->
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#home" class="logo" aria-label="AURELLE home">
-      <svg viewBox="0 0 48 48" class="logo-svg"><use href="#logo-mark"/></svg>
-      <span>AURELLE</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#home" class="ul">Home</a>
-      <a href="#collections" class="ul">Collections</a>
-      <a href="#rings" class="ul">Rings</a>
-      <a href="#necklaces" class="ul">Necklaces</a>
-      <a href="#earrings" class="ul">Earrings</a>
-      <a href="#story" class="ul">Our Story</a>
-    </nav>
-    <div class="nav-icons">
-      <button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
-      <button aria-label="Wishlist" class="wish-btn"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg><b id="wishCount">0</b></button>
-      <button aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></button>
-      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-mark">É</span>
+      <span class="loader-word">ÉLORÉ</span>
+      <div class="loader-line"><span></span></div>
     </div>
   </div>
-</header>
 
-<div class="menu" id="menu" aria-hidden="true">
-  <nav aria-label="Mobile">
+  <div class="progress" id="progress"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="sparkles" id="sparkles"></div>
+
+  <header class="nav" id="header">
+    <a href="#home" class="logo" aria-label="ÉLORÉ home">
+      <span class="logo-symbol">É</span>
+      <span>ÉLORÉ</span>
+    </a>
+
+    <nav class="nav-links" id="desktopNav">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#bestsellers">Jewellery</a>
+      <a href="#story">Our Story</a>
+      <a href="#craftsmanship">Craftsmanship</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a href="#bestsellers" class="wish-btn" aria-label="Wishlist">
+        <i data-lucide="heart"></i>
+        <span class="wish-count" id="wishCount">0</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu">
+    <button class="menu-close" id="menuClose" aria-label="Close menu">×</button>
     <a href="#home">Home</a>
     <a href="#collections">Collections</a>
-    <a href="#rings">Rings</a>
-    <a href="#necklaces">Necklaces</a>
-    <a href="#earrings">Earrings</a>
+    <a href="#bestsellers">Jewellery</a>
     <a href="#story">Our Story</a>
+    <a href="#craftsmanship">Craftsmanship</a>
+    <a href="#newsletter">Stay Connected</a>
+    <p>TIMELESS BEAUTY. MODERN SOUL.</p>
   </nav>
-  <p class="menu-foot">Elegance, Crafted to Last.</p>
-</div>
 
-<main>
-<!-- Hero -->
-<section class="hero" id="home">
-  <div class="hero-bg" data-speed="0.15"></div>
-  <span class="gline gl-1"></span><span class="gline gl-2"></span>
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow fade-up" style="--d:.1s">Maison de joaillerie · Est. 1987</p>
-      <h1 class="split" data-split>Where Elegance Becomes <em>Eternal.</em></h1>
-      <p class="lead fade-up" style="--d:.9s">Discover extraordinary pieces designed to celebrate life's most beautiful moments.</p>
-      <div class="hero-cta fade-up" style="--d:1.1s">
-        <a href="#collections" class="btn btn-solid"><span>Explore Collection</span></a>
-        <a href="#story" class="btn btn-ghost"><span>Discover Our Story</span></a>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" data-speed="0.12"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow fade-up">THE ART OF FINE JEWELLERY</p>
+          <h1 class="split">
+            Elegance<br>
+            <em>Beyond</em><br>
+            Ordinary.
+          </h1>
+          <p class="hero-description fade-up">
+            Discover pieces that tell your story. Designed with passion,
+            crafted with precision, and made to be treasured forever.
+          </p>
+          <div class="hero-buttons fade-up">
+            <a href="#collections" class="btn btn-dark">Explore Collection <span>↗</span></a>
+            <a href="#story" class="text-link">Discover ÉLORÉ</a>
+          </div>
+        </div>
+        <div class="hero-art" data-depth="0.08">
+          <div class="hero-art-frame">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1000&q=85" alt="Elegant gold jewellery">
+          </div>
+          <span class="hero-float">A little luxury,<br>every day.</span>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>01 / 04 — THE SIGNATURE COLLECTION</span>
+        <a href="#collections" class="scroll-link">SCROLL TO DISCOVER ↓</a>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>TIMELESS ELEGANCE</span><b>✦</b>
+        <span>MADE TO BE TREASURED</span><b>✦</b>
+        <span>THE ART OF DETAIL</span><b>✦</b>
+        <span>TIMELESS ELEGANCE</span><b>✦</b>
+        <span>MADE TO BE TREASURED</span><b>✦</b>
+        <span>THE ART OF DETAIL</span><b>✦</b>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="arch" data-speed="0.06">
-        <div class="arch-glow"></div>
-        <svg class="hero-ring float" data-depth="30"><use href="#ring"/></svg>
+
+    <section class="section collections" id="collections">
+      <div class="sec-head reveal">
+        <p class="eyebrow">CURATED FOR YOU</p>
+        <h2>Explore Our <em>Collections</em></h2>
+        <p>Find the piece that feels like you.</p>
       </div>
-      <svg class="hero-float f1 float" data-depth="55"><use href="#earrings"/></svg>
-      <svg class="hero-float f2 float" data-depth="-35"><use href="#pendant"/></svg>
-      <svg class="hero-float f3 float" data-depth="45"><use href="#pearls"/></svg>
-      <div class="badge">
-        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
-        <text><textPath href="#circ">HAND CRAFTED · FOREVER · HAND CRAFTED · FOREVER ·</textPath></text></svg>
-        <i></i>
+
+      <div class="coll-grid">
+        <a href="#bestsellers" class="coll coll-tall reveal">
+          <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=85" alt="Gold rings collection">
+          <div class="coll-shade"></div>
+          <div class="coll-info"><span>01 / SIGNATURE</span><h3>Rings</h3><p>Discover the collection ↗</p></div>
+        </a>
+        <a href="#bestsellers" class="coll reveal">
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85" alt="Elegant necklaces">
+          <div class="coll-shade"></div>
+          <div class="coll-info"><span>02 / ELEGANCE</span><h3>Necklaces</h3><p>Discover the collection ↗</p></div>
+        </a>
+        <a href="#bestsellers" class="coll reveal">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=85" alt="Luxury earrings">
+          <div class="coll-shade"></div>
+          <div class="coll-info"><span>03 / RADIANCE</span><h3>Earrings</h3><p>Discover the collection ↗</p></div>
+        </a>
+        <a href="#bestsellers" class="coll coll-wide reveal">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1200&q=85" alt="Bracelets collection">
+          <div class="coll-shade"></div>
+          <div class="coll-info"><span>04 / EVERYDAY LUXURY</span><h3>Bracelets</h3><p>Discover the collection ↗</p></div>
+        </a>
       </div>
-      <div class="sparkles" id="sparkles"></div>
-    </div>
-  </div>
-  <a href="#collections" class="scroll-cue" aria-label="Scroll down"><span>Scroll</span><i></i></a>
-</section>
+    </section>
 
-<!-- Marquee -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Diamonds</span><span>✦</span><span>Pearls</span><span>✦</span><span>Gold</span><span>✦</span><span>Emeralds</span><span>✦</span>
-    <span>Diamonds</span><span>✦</span><span>Pearls</span><span>✦</span><span>Gold</span><span>✦</span><span>Emeralds</span><span>✦</span>
-  </div>
-</div>
-
-<!-- Collections -->
-<section class="section" id="collections">
-  <header class="sec-head reveal">
-    <p class="eyebrow">Shop by Collection</p>
-    <h2>Four <em>Worlds</em> of Brilliance</h2>
-  </header>
-  <div class="coll-grid">
-    <a href="#rings" class="coll reveal tone-1" style="--i:0">
-      <div class="coll-img"><svg><use href="#ring"/></svg></div>
-      <div class="coll-txt"><span class="num">01</span><h3>The Royal Collection</h3><p>Regal silhouettes inspired by crown jewels.</p><span class="more ul">Explore</span></div>
-    </a>
-    <a href="#rings" class="coll reveal tone-2 offset" style="--i:1">
-      <div class="coll-img"><svg><use href="#bracelet"/></svg></div>
-      <div class="coll-txt"><span class="num">02</span><h3>Eternal Diamonds</h3><p>Light, captured and set forever.</p><span class="more ul">Explore</span></div>
-    </a>
-    <a href="#necklaces" class="coll reveal tone-3" style="--i:2">
-      <div class="coll-img"><svg><use href="#earrings"/></svg></div>
-      <div class="coll-txt"><span class="num">03</span><h3>Golden Hour</h3><p>Warm gold that glows like late sunlight.</p><span class="more ul">Explore</span></div>
-    </a>
-    <a href="#necklaces" class="coll reveal tone-4 offset" style="--i:3">
-      <div class="coll-img"><svg><use href="#pearls"/></svg></div>
-      <div class="coll-txt"><span class="num">04</span><h3>Pearl Elegance</h3><p>Lustrous pearls, quietly unforgettable.</p><span class="more ul">Explore</span></div>
-    </a>
-  </div>
-</section>
-
-<!-- Bestsellers -->
-<section class="section best" id="rings">
-  <header class="sec-head reveal">
-    <p class="eyebrow">Bestsellers</p>
-    <h2>Pieces <em>Loved</em> Forever</h2>
-  </header>
-  <div class="prod-grid" id="necklaces">
-    <article class="card reveal" style="--i:0">
-      <div class="stage t1"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#ring"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Diamond Solitaire Ring</h3><p class="price">$4,800</p></div>
-    </article>
-    <article class="card reveal" style="--i:1">
-      <div class="stage t2"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#pearls"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Royal Pearl Necklace</h3><p class="price">$3,250</p></div>
-    </article>
-    <article class="card reveal" style="--i:2" id="earrings">
-      <div class="stage t3"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#earrings"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Golden Halo Earrings</h3><p class="price">$2,150</p></div>
-    </article>
-    <article class="card reveal" style="--i:3">
-      <div class="stage t4"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#bracelet"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Celestial Bracelet</h3><p class="price">$3,900</p></div>
-    </article>
-    <article class="card reveal" style="--i:4">
-      <div class="stage t5"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#emring"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Emerald Elegance Ring</h3><p class="price">$5,600</p></div>
-    </article>
-    <article class="card reveal" style="--i:5">
-      <div class="stage t6"><button class="wish" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"/></svg></button><svg class="art"><use href="#pendant"/></svg><span class="tag">Discover Piece</span></div>
-      <div class="info"><h3>Aurora Pendant</h3><p class="price">$2,780</p></div>
-    </article>
-  </div>
-</section>
-
-<!-- Story -->
-<section class="story" id="story">
-  <div class="story-grid">
-    <div class="story-imgs">
-      <div class="s-img big reveal-img" data-speed="0.05"><svg><use href="#pendant"/></svg></div>
-      <div class="s-img small reveal-img" data-speed="-0.08"><svg><use href="#ring"/></svg></div>
-      <span class="gline gl-3"></span>
-    </div>
-    <div class="story-copy">
-      <p class="eyebrow reveal">Our Story</p>
-      <h2 class="reveal">More Than Jewellery. <em>A Legacy of Elegance.</em></h2>
-      <p class="reveal">AURELLE began in a small atelier with a single belief: a jewel should outlive the moment it celebrates. Every piece is drawn by hand, cast in recycled gold and set stone by stone by artisans who have spent decades perfecting their craft.</p>
-      <p class="reveal">Today we design for those who value quiet luxury — pieces that are worn daily, inherited gladly and remembered always.</p>
-      <p class="sign reveal">Isabelle Aurel <small>Founder &amp; Creative Director</small></p>
-    </div>
-  </div>
-</section>
-
-<!-- Craft -->
-<section class="section craft">
-  <header class="sec-head reveal">
-    <p class="eyebrow">The AURELLE Standard</p>
-    <h2>Made With <em>Intention</em></h2>
-  </header>
-  <div class="craft-grid">
-    <div class="feat reveal" style="--i:0">
-      <div class="icon"><svg viewBox="0 0 48 48"><path d="M24 6l12 8-4 20H16L12 14z"/><path d="M12 14h24M24 6v28"/><path d="M16 42h16"/></svg></div>
-      <h3>Exceptional Craftsmanship</h3><p>Over 120 hours of hand finishing on every signature piece.</p>
-    </div>
-    <div class="feat reveal" style="--i:1">
-      <div class="icon"><svg viewBox="0 0 48 48"><path d="M10 34c0-14 10-22 28-24-2 18-10 28-24 28"/><path d="M10 40c4-10 10-16 18-20"/></svg></div>
-      <h3>Ethically Sourced Materials</h3><p>Recycled gold and conflict-free stones, traced from origin.</p>
-    </div>
-    <div class="feat reveal" style="--i:2">
-      <div class="icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 12v12l8 5"/></svg></div>
-      <h3>Timeless Design</h3><p>Silhouettes created to be worn today and passed on tomorrow.</p>
-    </div>
-  </div>
-</section>
-
-<!-- Testimonials -->
-<section class="section testi">
-  <header class="sec-head reveal">
-    <p class="eyebrow">Kind Words</p>
-    <h2>Worn With <em>Love</em></h2>
-  </header>
-  <div class="testi-grid">
-    <figure class="quote reveal" style="--i:0"><div class="stars">★★★★★</div><blockquote>The solitaire is breathtaking. It caught the light the moment I opened the box — my proposal was perfect.</blockquote><figcaption><span class="av">C</span>Charlotte Bennett<small>London</small></figcaption></figure>
-    <figure class="quote reveal mid" style="--i:1"><div class="stars">★★★★★</div><blockquote>Impeccable packaging, flawless finishing. The pearl necklace has become my everyday signature.</blockquote><figcaption><span class="av">S</span>Sofia Marchetti<small>Milan</small></figcaption></figure>
-    <figure class="quote reveal" style="--i:2"><div class="stars">★★★★★</div><blockquote>I wanted something timeless for our anniversary. The Aurora pendant felt personal and truly luxurious.</blockquote><figcaption><span class="av">A</span>Ananya Rao<small>Mumbai</small></figcaption></figure>
-  </div>
-</section>
-
-<!-- Newsletter -->
-<section class="news">
-  <div class="news-box reveal">
-    <span class="gline gl-4"></span>
-    <p class="eyebrow">Newsletter</p>
-    <h2>A Little <em>Sparkle</em> in Your Inbox.</h2>
-    <p>New collections, private previews and stories from the atelier.</p>
-    <form id="newsForm" novalidate>
-      <label class="sr" for="email">Email address</label>
-      <input type="email" id="email" placeholder="Your email address" required autocomplete="email">
-      <button type="submit" class="btn btn-solid"><span>Subscribe</span></button>
-    </form>
-    <p class="form-msg" id="formMsg" role="status"></p>
-  </div>
-</section>
-</main>
-
-<footer class="footer">
-  <div class="foot-grid">
-    <div class="foot-brand">
-      <a href="#home" class="logo"><svg viewBox="0 0 48 48" class="logo-svg"><use href="#logo-mark"/></svg><span>AURELLE</span></a>
-      <p>Elegance, Crafted to Last.</p>
-      <div class="social">
-        <a href="#home" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a>
-        <a href="#home" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
-        <a href="#home" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 8c3-1 5 1 4 4s-3 2-3 0M11 11l-2 8"/></svg></a>
-        <a href="#home" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5v5l4-2.5z"/></svg></a>
+    <section class="section products" id="bestsellers">
+      <div class="sec-head reveal">
+        <p class="eyebrow">THE ÉLORÉ EDIT</p>
+        <h2>Pieces to <em>Adore</em></h2>
+        <p>Thoughtfully selected. Beautifully unforgettable.</p>
       </div>
-    </div>
-    <div><h4>Quick Links</h4><a href="#home" class="ul">Home</a><a href="#story" class="ul">Our Story</a><a href="#rings" class="ul">Bestsellers</a><a href="#home" class="ul">Journal</a></div>
-    <div><h4>Collections</h4><a href="#collections" class="ul">The Royal Collection</a><a href="#collections" class="ul">Eternal Diamonds</a><a href="#collections" class="ul">Golden Hour</a><a href="#collections" class="ul">Pearl Elegance</a></div>
-    <div><h4>Customer Care</h4><a href="#home" class="ul">Shipping &amp; Returns</a><a href="#home" class="ul">Ring Size Guide</a><a href="#home" class="ul">Jewellery Care</a><a href="#home" class="ul">Contact Us</a></div>
-  </div>
-  <div class="foot-bottom"><p>© 2026 AURELLE. All rights reserved. A fictional brand created for a design hackathon.</p><a href="#home" class="ul">Back to top ↑</a></div>
-</footer>
 
-<script src="script.js"></script>
+      <div class="prod-grid">
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85" alt="Solitaire gold ring">
+            <span class="tag">BESTSELLER</span>
+            <button class="wish" aria-label="Add Solitaire Ring to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>The Solitaire Ring</h3><p>18K Gold · Signature</p></div><strong>₹4,999</strong></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85" alt="Pearl necklace">
+            <span class="tag">NEW ARRIVAL</span>
+            <button class="wish" aria-label="Add Pearl Necklace to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>The Pearl Necklace</h3><p>Freshwater Pearl · Classic</p></div><strong>₹6,499</strong></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85" alt="Golden drop earrings">
+            <span class="tag">ÉLORÉ FAVOURITE</span>
+            <button class="wish" aria-label="Add Golden Earrings to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>Golden Drops</h3><p>Gold Finish · Statement</p></div><strong>₹3,299</strong></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85" alt="Minimal gold bracelet">
+            <span class="tag">TIMELESS</span>
+            <button class="wish" aria-label="Add Minimal Bracelet to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>The Minimal Bracelet</h3><p>Gold Finish · Everyday</p></div><strong>₹2,899</strong></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=85" alt="Statement gemstone ring">
+            <span class="tag">LIMITED EDITION</span>
+            <button class="wish" aria-label="Add Aurora Ring to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>The Aurora Ring</h3><p>Crystal Detail · Modern</p></div><strong>₹5,499</strong></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="stage">
+            <img class="art" src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85" alt="Layered gold necklace">
+            <span class="tag">EDITOR'S PICK</span>
+            <button class="wish" aria-label="Add Layered Necklace to wishlist"><i data-lucide="heart"></i></button>
+            <a href="#newsletter" class="discover-piece">DISCOVER PIECE ↗</a>
+          </div>
+          <div class="info"><div><h3>Layered Grace</h3><p>Gold Finish · Contemporary</p></div><strong>₹4,299</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="story-grid">
+        <div class="story-imgs reveal">
+          <img class="story-main" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85" alt="Jewellery craftsmanship">
+          <div class="story-stamp">É<br><small>EST. WITH LOVE</small></div>
+        </div>
+        <div class="story-content reveal">
+          <p class="eyebrow">THE STORY OF ÉLORÉ</p>
+          <h2>Beauty in Every <em>Little Detail.</em></h2>
+          <div class="gold-line"></div>
+          <p>At ÉLORÉ, we believe jewellery is more than an accessory. It is a reflection of individuality, a celebration of milestones, and a memory you can carry with you.</p>
+          <p>Every design is inspired by the beauty of simplicity and the magic of meaningful moments. Our vision is to make elegance feel personal, effortless, and timeless.</p>
+          <a href="#craftsmanship" class="btn btn-outline">Our Philosophy <span>↗</span></a>
+          <span class="story-signature">With love, ÉLORÉ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section craft" id="craftsmanship">
+      <div class="sec-head reveal">
+        <p class="eyebrow">THE ÉLORÉ PROMISE</p>
+        <h2>Crafted with <em>Intention</em></h2>
+        <p>Because the smallest details make the biggest difference.</p>
+      </div>
+      <div class="craft-grid">
+        <div class="feat reveal"><span class="feat-number">01</span><i data-lucide="gem"></i><h3>Thoughtful Design</h3><p>Each piece is imagined with a balance of modern expression and timeless elegance.</p></div>
+        <div class="feat reveal"><span class="feat-number">02</span><i data-lucide="sparkles"></i><h3>Attention to Detail</h3><p>From delicate finishes to beautiful forms, every detail has a purpose.</p></div>
+        <div class="feat reveal"><span class="feat-number">03</span><i data-lucide="heart-handshake"></i><h3>Made to Treasure</h3><p>Jewellery designed to become part of your moments, memories, and stories.</p></div>
+      </div>
+    </section>
+
+    <section class="editorial">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85" alt="Luxury jewellery editorial">
+      <div class="editorial-overlay"></div>
+      <div class="editorial-content reveal">
+        <p class="eyebrow">A NEW WAY TO SHINE</p>
+        <h2>Own Your<br><em>Kind of Elegance.</em></h2>
+        <a href="#bestsellers" class="btn btn-light">Find Your Piece ↗</a>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="sec-head reveal">
+        <p class="eyebrow">KIND WORDS</p>
+        <h2>Notes of <em>Love</em></h2>
+        <p>Sample testimonials for the website design preview.</p>
+      </div>
+      <div class="testi-grid">
+        <blockquote class="quote reveal"><span>★★★★★</span><p>“A beautiful design with such delicate details. It feels effortlessly elegant.”</p><cite>— Aanya, sample review</cite></blockquote>
+        <blockquote class="quote reveal"><span>★★★★★</span><p>“The pieces have a lovely timeless feel. I adore the little details.”</p><cite>— Meera, sample review</cite></blockquote>
+        <blockquote class="quote reveal"><span>★★★★★</span><p>“A lovely blend of modern style and classic inspiration.”</p><cite>— Riya, sample review</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="news" id="newsletter">
+      <div class="news-inner reveal">
+        <p class="eyebrow">A NOTE FROM ÉLORÉ</p>
+        <h2>A Little More <em>Lovely.</em></h2>
+        <p>Join our mailing list for collection updates, inspiration, and a little sparkle in your inbox.</p>
+        <form id="newsForm">
+          <label class="sr-only" for="email">Your email address</label>
+          <input type="email" id="email" placeholder="Your email address" required>
+          <button type="submit">JOIN US ↗</button>
+        </form>
+        <p id="formMsg" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-symbol">É</span><span>ÉLORÉ</span></a>
+        <p>Jewellery that celebrates<br>the art of being you.</p>
+        <div class="footer-social">
+          <a href="#newsletter" aria-label="Instagram">IG</a>
+          <a href="#newsletter" aria-label="Pinterest">PI</a>
+          <a href="#newsletter" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="footer-column"><h4>EXPLORE</h4><a href="#collections">Collections</a><a href="#bestsellers">Best Sellers</a><a href="#story">Our Story</a><a href="#craftsmanship">Craftsmanship</a></div>
+      <div class="footer-column"><h4>INFORMATION</h4><a href="#newsletter">Contact</a><a href="#newsletter">Shipping</a><a href="#newsletter">Returns</a><a href="#newsletter">FAQs</a></div>
+      <div class="footer-column"><h4>THE ÉLORÉ WORLD</h4><p>Stay inspired. Stay timeless.</p><a href="#newsletter">Join our newsletter ↗</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 ÉLORÉ. ALL RIGHTS RESERVED.</span><span>MADE WITH ELEGANCE ✦</span></div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
